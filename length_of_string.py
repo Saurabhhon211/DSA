@@ -5,7 +5,6 @@ def string_length(s):
     return count
 
 
-
 if __name__ == "__main__":
     s = input()
     print(string_length(s))
