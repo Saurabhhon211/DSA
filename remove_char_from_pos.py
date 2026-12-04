@@ -1,5 +1,11 @@
 def char_removal(s,p):
-    return s[:p] + s[p+1:] 
+    a = ""
+    for i in range(len(s)):
+        if i == p:
+            continue
+        a += s[i]
+    return a
+
 
 if __name__ == "__main__":
     s,p = input("Enter The String::"),int(input("Enter the position of character you want to remove::"))
