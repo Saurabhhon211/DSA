@@ -1,7 +1,7 @@
 def char_pos(s,p,c):
     a = ""
     for i in range(len(s)):
-        if i == p:
+        if i+1 == p:
             a += c
         a += s[i]
     return a
