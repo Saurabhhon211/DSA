@@ -17,4 +17,4 @@ if __name__ == "__main__":
     if panagram():
         print("Panagram!!!")
     else:
-        print("Not Panagram!!!")
+        print("Not Panagram!!")
